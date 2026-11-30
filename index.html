@@ -123,6 +123,7 @@
       background: var(--success);
       color: #052e16;
       min-width: 165px;
+      flex-shrink: 0;
     }
 
     .card {
@@ -146,16 +147,22 @@
       background: var(--bg);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 12px;
+      padding: 10px 12px;
     }
 
     .key-value {
-      flex: 1 1 280px;
+      flex: 1 1 260px;
+      min-width: 0;
+      white-space: nowrap;
+      overflow-x: auto;
+      scrollbar-width: thin;
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       font-size: 13px;
       color: #e2e8f0;
-      word-break: break-all;
-      padding: 4px 6px;
+      padding: 8px 10px;
+      background: rgba(15, 24, 44, 0.85);
+      border-radius: 10px;
+      border: 1px solid rgba(148, 163, 184, 0.12);
     }
 
     .steps {
@@ -233,7 +240,7 @@
     <section id="key-block" class="card">
       <h2>Ключ доступа</h2>
       <p class="lead" style="margin-bottom: 12px;">
-        Скопируйте ключ и вставьте его в приложение <strong>AmneziaVPN</strong> при добавлении нового сервера.
+        Нажмите «Скопировать ключ» или прокрутите строку вбок, затем вставьте ключ в <strong>AmneziaVPN</strong>.
       </p>
       <div class="key-panel">
         <div id="accessKey" class="key-value">vpn://AAALs3jalVZdTuNIEH7nFJE1b5AQ_5GAxIMJWZIwYTIxO8BgFHXsTjBx2h67bf6EtFfZK6y092BvtF3VxsTgjJQkiqrqq6qurv7K7uetmvgobsg48RmNE-Wgdo02-DwXEnqR-7mAy0YEjv2ETAPaCcOFTyGFEjJl57NfTwVMrYQ0gLRKSAdIr4QMgIxKiBKPxqM45NTlfshO6SP4Tu-94NdA4xfZxY_9qWVFx900aj9tZ925zu5YJyQnZGq0W0et5mFV2j5uoRLR1iL6WsRYi5jrkIELiFkJLckDgs1q1GfY_0r0lNKIBH5Gz_0lDVOOeepq5TpD8tAjzEtuyYJanNNlxPHUVbOuVSYfC-9weR4TP5AcW0OQMb0Tp2XNOI2hDJmzWVfb1Vnpgj6WnZvCWVvvvLI3vd6qcrMlRSuJaGu_wfTfYMZ6LCAJn4jxm_kwW8qz82GYHOXAEc1ylB1HjA9qqlQ0VDSp6KjoUjFQMaTyeQwQ3WQOMNHAxThTKoJoUm3mus9kbVL_SCbpK9iEaBV9ZDTwB13KhFltwgeK5HHIkRxfJUVeFLLiHV6tSvAAATtvrmyorZU0vaQZqxoJgvCeehM_gjKvHaXZwO-uXO_gAIQbIbmBTxnvexjcfvRCc94Jbse92669O_16No_Jyc-vP4ZN63G6t83d9pCEVrfVacv2y2ixSr6jRruhNrRVKIr9bLLIj3fY07yBfTfqbw_aT1PWG2fuONsj6fDp1PJni1aYJloz8Yb76fdS_iidFjk2rxFpjLHXfSZOYEZceuM4zPK8mCZJ7bD2Vviurgn78ZktbF9G4_7QGl9NhLpT-2J3O9_OjnNdOI3EvgingrjCd6N9OWzgihgTBEFQXB5l8gBmkG0VrFCLrRWSXkjGm9RDPxDADS3gpYMATgYIn0dNIBsNmsPK9MWSJXlzKKcurC2IC8bSOEBAPgwO-ziFsGmYQYdVTSCG1uVKpekTgJg9cVqlB9ObVfyuR5TGcM6jdBr4rtz32bcsOeobLd7nwZDYvfj7yfF5fLWM0la0fTlu3i5mR3x-mdE_rg7xlKmoJqaejL7zf1npoNPp7LXD3k_SenrIzIveMLQvxw_J3fJePRr2_oznTNu3INqSQ9gfQVnFAO7UcPoc1mVeFPoMG9BqqNp-Q90zG6puHuim1oaGjMQ-_YSLESiaBuds1nVAkd23YcLPSP5IKadBfMlTOZt6aw8NUZFTjBSNJphVPrQxL_qEMTyGsAxQk0Uxfhu1AHIlNM5oXBrhjQ5Beal6QUGF-L6EEisdBOFDNwwmGew3xCuG3qi85CXplFE-IfJxIF_Y-DyofGPzmLAElp_gEuCeepFScnwpx71fZMGbLBl98kld3Fu197AXlG5koOLRGUkD3lkbV_glbuxHPN_g69-v__731-s_8F9TCyeWyOtDA78rZnlzQGIW5lkYLwlfaZuaA29MwytYiWjK1svW_8noIpk</div>
